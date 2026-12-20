@@ -1,9 +1,8 @@
-# pandas & scikit-learn Labs — Data Exercises
+# Tabular data pipelines and validation
 
-Lab notebooks, end-of-unit assignments and in-class AI-challenge submissions
-from the DataCamp / M1 Data-Camp week.
+Build a repeatable path from raw tables to predictions using pandas and scikit-learn. The examples combine column-specific preprocessing with cross-validation so transformations can be fitted within each training fold.
 
-## Highlights
+## What’s inside
 
 - **Core labs** (`labs/`): pandas overview, sklearn pipeline /
   ColumnTransformer, cross-validation and metrics, regression and
@@ -46,8 +45,6 @@ challenges/
 
 ## Notes
 
-- Coursework / lab exercises and in-class challenge submissions for the
-  DataCamp M1 week.
 - Lecture slides (`Datacamp-*.pdf`, `Day-01-*.pdf`, `251217_datacamp_tokam.pdf`)
   and the `DataCamp课程.png` cover image are excluded.
 - Competition data files (`.h5` spectra, `vmm_flowdata.csv`, `sota_weights.pth`,
