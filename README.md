@@ -1,6 +1,18 @@
-# Tabular data pipelines and validation
+# Tabular Pipelines and Cross-Validation
 
 Build a repeatable path from raw tables to predictions using pandas and scikit-learn. The examples combine column-specific preprocessing with cross-validation so transformations can be fitted within each training fold.
+
+[Follow a column transformer](labs/01-sklearn_API_pipeline_columntransformer.ipynb) · [Project index](https://github.com/lllllllllLLLLLR/lllllllllLLLLLR#projects-by-research-area) · Nov 2025 – Mar 2026 source files · GitHub, Oct 2026
+
+![Five stratified splits with and without shuffling. The pattern shows how row order affects fold membership.](docs/figures/folds.png)
+
+_Five stratified splits with and without shuffling. The pattern shows how row order affects fold membership._ [Notebook · cell 100](labs/01-sklearn_API_pipeline_columntransformer.ipynb)
+
+## What to check
+
+Even an imputation median can leak information when computed on the full table. Fit preprocessing inside each training fold and apply the fitted transformation to its validation fold.
+
+Inspect the training and validation indices in the linked notebook before fitting a transformer.
 
 ## Preprocessing checks
 
