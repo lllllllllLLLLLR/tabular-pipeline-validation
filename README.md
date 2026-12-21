@@ -2,6 +2,10 @@
 
 Build a repeatable path from raw tables to predictions using pandas and scikit-learn. The examples combine column-specific preprocessing with cross-validation so transformations can be fitted within each training fold.
 
+## Preprocessing checks
+
+The [Titanic pipeline](labs/01-sklearn_API_pipeline_columntransformer.ipynb) demonstrates why raw strings and missing values cause model fitting to fail. The two early examples report only the expected input errors. The final pipeline imputes and encodes each column group within each fold and accepts unseen categories. Reproduce the full split with OpenML access. Smoke tests used synthetic missing values and a rare category.
+
 ## What’s inside
 
 - **Core labs** (`labs/`): pandas overview, sklearn pipeline /
